@@ -134,8 +134,14 @@ Compression ratio = 82,944 kbps ÷ compressed bitrate.
 
 ### Datasets
 
-- **VCD** (Video Conferencing Dataset, Naderi et al., ICASSP 2024): public. Download it from its authors; it is
-  not included here.
-- **Own recordings** (Scenarios 2, 4, 5): not included, because they show real people.
+| Scenario | Clips | Where |
+|---|---|---|
+| 1. VCD, still backgrounds | 40 | public: https://github.com/microsoft/VCD |
+| 2. Own recordings, walking | 21 | private dataset repo |
+| 3. VCD people on moving backgrounds | 15 | private dataset repo |
+| 4. Own recordings, moving background | 24 | private dataset repo |
+| 5. Own recordings, moving person and camera | 22 | private dataset repo |
 
-
+Scenarios 2–5 are in a **private** repository, because they show real people:
+https://github.com/sowmyadh1rao/semantic-video-conferencing-dataset
+Researchers can request access from the author.
