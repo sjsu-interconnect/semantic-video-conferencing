@@ -143,5 +143,5 @@ Compression ratio = 82,944 kbps ÷ compressed bitrate.
 | 5. Own recordings, moving person and camera | 22 | private dataset repo |
 
 Scenarios 2–5 are in a **private** repository, because they show real people:
-https://github.com/sowmyadh1rao/semantic-video-conferencing-dataset
+https://github.com/sjsu-interconnect/semantic-video-conferencing-dataset
 Researchers can request access from the author.
