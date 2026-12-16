@@ -1,9 +1,5 @@
 # Semantic-Aware Video Compression Architecture for Video Conferencing
 
-CS298 Master's Project, San José State University (December 2026)
-**Author:** Dhareshwar Sowmya Rao · **Advisor:** Dr. Genya Ishigaki
-**Committee:** Dr. Navrati Saxena, Dr. Vuthea Chheang
-
 A semantic video-call system that splits every frame into a **region of interest (ROI)**, the speaker and any
 object the speaker names by voice, and a **region of non-interest (RONI)**, the rest of the scene.
 
