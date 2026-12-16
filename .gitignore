@@ -1,0 +1,35 @@
+# secrets and AWS state: never commit
+keys/
+*.pem
+*.key
+terraform.tfvars
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+.env
+
+# data and results (too large / private recordings)
+clips/
+videos/
+results/
+*.mp4
+*.webm
+*.avi
+*.mov
+*.npy
+*.pt
+*.ckpt
+*.safetensors
+
+# python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,5 @@
+# Copy this file to terraform.tfvars and put YOUR IP in it:
+#   cp terraform.tfvars.example terraform.tfvars
+# Find your IP with:  curl -s https://checkip.amazonaws.com
+my_ip = "0.0.0.0"
+# instance_type = "g5.xlarge"     # A10G (default). "g4dn.xlarge" = T4
