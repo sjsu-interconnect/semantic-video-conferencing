@@ -138,20 +138,4 @@ Compression ratio = 82,944 kbps ÷ compressed bitrate.
   not included here.
 - **Own recordings** (Scenarios 2, 4, 5): not included, because they show real people.
 
-## Live system vs evaluation
 
-The live demo sends the 8-bit latent and an uncompressed mask (about 5.2 Mbps). The delta coding and the
-arithmetic coder (about 230 kbps) are used only in the offline evaluation, which produces all reported numbers.
-Adding them to the live system needs only the decoder to reverse those steps.
-
-## Citation
-
-```bibtex
-@mastersthesis{rao2026semantic,
-  author = {Dhareshwar Sowmya Rao},
-  title  = {Semantic-Aware Video Compression Architecture for Video Conferencing},
-  school = {San Jos\'e State University},
-  year   = {2026},
-  type   = {Master's Project (CS298)}
-}
-```
